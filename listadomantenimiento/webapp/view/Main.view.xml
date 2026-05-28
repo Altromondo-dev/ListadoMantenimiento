@@ -1,0 +1,102 @@
+<mvc:View controllerName="transener.listadomantenimiento.controller.Main"
+  xmlns:mvc="sap.ui.core.mvc" displayBlock="true"
+  xmlns="sap.m">
+  <Shell >
+  <Page id="page" title="{i18n>title}">
+
+  <Title text="Habilitaciones del Personal de Mantenimiento - Transener y Transba" titleStyle="H3" class="sapUiSmallMargin" />
+
+  <VBox class="sapUiMediumMargin" >
+
+    <Text text="Acceso al Listado de Habilitaciones (Por Favor ver modo de Trabajo)" class="sapUiSmallMarginBottom subtitle" />
+
+    <HBox class="sapUiTinyMarginBeginEnd">
+      <Text text="●" class="sapUiSmallMarginEnd" />
+      <Text text="Si estás desde la Red de la Empresa," class="sapUiTinyMarginEnd "/>
+      <Link text="accede por acá" href="https://bi.transener.com.ar/QvAJAXZfc/opendoc.htm?document=HABILITACIONES%2FHABILITACIONES.qvw&amp;host=QVS%40qvprd2" target="_blank" />
+    </HBox>
+
+    <HBox class="sapUiTinyMarginBeginEnd">
+      <Text text="●" class="sapUiSmallMarginEnd " />
+      <Text text="Si estás en modo Home Office, debes hacerlo a través de CITRIX, " class="sapUiTinyMarginEnd "/>
+      <Link text="accede por acá" href="https://portal.transener.com.ar/logon/LogonPoint/tmindex.html" target="_blank" />
+    </HBox>
+  </VBox>
+
+  <VBox class="sapUiMediumMargin">
+
+    <Text text="Sistema de Solicitud de Habilitaciones" class="sapUiSmallMarginBottom subtitle" />
+
+    <HBox class="sapUiTinyMarginBeginEnd">
+      <Text text="●" class="sapUiSmallMarginEnd" />
+      <Link text="Acceso al Sistema" href="https://transener-pm-fiorip.launchpad.cfapps.us10.hana.ondemand.com/site?siteId=bce9318f-b6da-4d77-bd00-a7fbd0bf1ad9#Shell-home" target="_blank" />
+    </HBox>
+
+    <HBox class="sapUiTinyMarginBeginEnd">
+      <Text text="●" class="sapUiSmallMarginEnd" />
+      <Link text="Instructivo" href="https://drive.google.com/file/d/1lSQMPvJDCI0vnPZwydPep0XuiZUiOL1s/view?usp=sharing" target="_blank" />
+    </HBox>
+  </VBox>
+
+  <VBox class="sapUiMediumMargin">
+    <Text text="Si tenes algún inconveniente por favor contáctanos" class="sapUiSmallMarginBottom subtitle" />
+
+    <HBox class="sapUiTinyMarginBeginEnd">
+      <Text text="●" class="sapUiSmallMarginEnd " />
+      <Text text="Matias Galván (Sistemas)" class="sapUiSmallMarginEnd TextColor" />
+    </HBox>
+
+    <HBox class="sapUiTinyMarginBeginEnd">
+      <Text text="●" class="sapUiSmallMarginEnd " />
+      <Text text="Horacio Parisi (AaM)" class="sapUiSmallMarginEnd TextColor" />
+    </HBox>
+  </VBox>
+
+  <VBox class="sapUiMediumMargin">
+    <Text text="Secretarias" class="sapUiSmallMarginBottom subtitle" />
+
+    <HBox class="sapUiTinyMarginBeginEnd">
+      <Text text="●" class="sapUiSmallMarginEnd " />
+      <Text text="Giuliana Fussero (Region Norte Transener) " class="sapUiSmallMarginEnd TextColor" />
+    </HBox>
+
+    <HBox class="sapUiTinyMarginBeginEnd">
+      <Text text="●" class="sapUiSmallMarginEnd " />
+      <Text text="Agustina Rossi (Region Centro Este Transener) " class="sapUiSmallMarginEnd TextColor" />
+    </HBox>
+
+    <HBox class="sapUiTinyMarginBeginEnd">
+      <Text text="●" class="sapUiSmallMarginEnd " />
+      <Text text="María Valentina Castillo (Region Sur Transener) " class="sapUiSmallMarginEnd TextColor" />
+    </HBox>
+
+    <HBox class="sapUiTinyMarginBeginEnd">
+      <Text text="●" class="sapUiSmallMarginEnd " />
+      <Text text="Victoria Ruth (Region Norte Transba) " class="sapUiSmallMarginEnd TextColor" />
+    </HBox>
+
+    <HBox class="sapUiTinyMarginBeginEnd">
+      <Text text="●" class="sapUiSmallMarginEnd " />
+      <Text text="Teo Lettos (Región Sur Transba)" class="sapUiSmallMarginEnd TextColor" />
+    </HBox>
+
+    <HBox class="sapUiTinyMarginBeginEnd">
+      <Text text="●" class="sapUiSmallMarginEnd " />
+      <Text text="Carlos Veltens (ARO)" class="sapUiSmallMarginEnd TextColor" />
+    </HBox>
+
+    <HBox class="sapUiTinyMarginBeginEnd">
+      <Text text="●" class="sapUiSmallMarginEnd " />
+      <Text text="Horacio Parisi (Gerencia de Coordinación Tecnica)" class="sapUiSmallMarginEnd TextColor" />
+    </HBox>
+
+    <HBox class="sapUiTinyMarginBeginEnd">
+      <Text text="●" class="sapUiSmallMarginEnd " />
+      <Text text="Sergio Pujol (Gerencia de Coordinación Tecnica - TcT)" class="sapUiSmallMarginEnd TextColor" />
+    </HBox>
+  </VBox>
+
+  <content />
+</Page>
+</Shell>
+</mvc:View>
